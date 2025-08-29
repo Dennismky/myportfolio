@@ -1,0 +1,81 @@
+Dennis Kyalo – Software Engineer Portfolio
+
+📞 +254746906609
+✉️ dennismky@gmail.com
+
+🌍 denniskyaloportfolio.vercel.app
+
+Profile
+
+Motivated and detail-oriented Software Engineer with experience in full-stack development, building scalable web applications, and delivering user-focused solutions. Skilled in both frontend and backend development with a strong foundation in React, JavaScript, Python, and SQL. Passionate about creating clean, responsive, and functional products.
+
+Skills
+
+Frontend: HTML5, CSS3, Tailwind CSS, JavaScript (ES6+), React, Responsive Web Design
+
+Backend: Python (Flask), SQLAlchemy, REST APIs, JSON Server
+
+Database Management: MySQL, SQLite, PostgreSQL
+
+Development Practices: CI/CD workflows, Git/GitHub (Pull Requests, Branching, Reviews), Agile tools (ClickUp), Pagination handling, Environment configuration
+
+Authentication & Security: JWT implementation, Route protection, User role management, Custom error handling
+
+Other: API integration, Maps & Data Visualization, Debugging & Performance Optimization
+
+Services
+
+Development of responsive websites and web applications
+
+Designing and implementing interactive UIs with seamless user experiences
+
+Backend development with secure APIs and database integration
+
+Error handling, authentication, and role-based access control
+
+Deployment and hosting on Vercel, Netlify, Render
+
+Projects
+1. Jiseti – Corruption Reporting Platform
+
+📌 A platform for reporting corruption cases with user/admin roles, JWT authentication, and media uploads.
+
+Frontend: Live Demo
+ | GitHub Repo
+
+Backend: Live API
+
+Tech Stack: React, Redux Toolkit, Flask, PostgreSQL, JWT, Tailwind CSS
+
+2. Fit App – Gym Member Management
+
+📌 A CRUD-based app to manage gym members with search and filter features.
+
+GitHub Repo
+
+Tech Stack: React, Tailwind CSS, Flask, SQLAlchemy
+
+3. Bot Battlr – Bot Army Game
+
+📌 A fun app where users can enlist, battle, and manage a collection of bots.
+
+GitHub Repo
+
+Tech Stack: React, Tailwind CSS, JSON Server
+
+Education
+
+Certificate in Software Engineering – Awarded 2025
+
+Moringa School – Software Engineering
+📅 February 2025 – August 2025
+
+Kenya Medical Training College – Medical Engineering
+📅 April 2021 – October 2023
+
+Contact
+
+📞 +254746906609
+🌍 Portfolio Website
+
+💻 GitHub
