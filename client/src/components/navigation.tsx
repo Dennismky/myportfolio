@@ -2,11 +2,10 @@ import { useState } from "react";
 import { Menu, X } from "lucide-react";
 import { useLanguage } from "./language-provider";
 import { Button } from "@/components/ui/button";
-import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
 
 export function Navigation() {
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
-  const { language, setLanguage, t } = useLanguage();
+  const { t } = useLanguage();
 
   const scrollToSection = (sectionId: string) => {
     const element = document.getElementById(sectionId);
@@ -16,33 +15,8 @@ export function Navigation() {
     setIsMobileMenuOpen(false);
   };
 
-  const languages = [
-    { code: "en", flag: "🇺🇸", name: "English" },
-    { code: "sw", flag: "🇰🇪", name: "Kiswahili" },
-    { code: "es", flag: "🇪🇸", name: "Español" },
-    { code: "fr", flag: "🇫🇷", name: "Français" }
-  ];
-
   return (
     <>
-      {/* Language Selector */}
-      <div className="fixed top-4 right-4 z-50 no-print">
-        <div className="bg-card rounded-lg shadow-lg border border-border p-2">
-          <Select value={language} onValueChange={setLanguage} data-testid="select-language">
-            <SelectTrigger className="w-auto border-0 focus:ring-0">
-              <SelectValue />
-            </SelectTrigger>
-            <SelectContent>
-              {languages.map((lang) => (
-                <SelectItem key={lang.code} value={lang.code}>
-                  {lang.flag} {lang.name}
-                </SelectItem>
-              ))}
-            </SelectContent>
-          </Select>
-        </div>
-      </div>
-
       {/* Navigation */}
       <nav className="fixed top-0 left-0 right-0 bg-card/80 backdrop-blur-sm border-b border-border z-40 no-print">
         <div className="container mx-auto px-6 py-4">
